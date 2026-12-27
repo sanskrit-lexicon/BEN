@@ -16,3 +16,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   detail was not reconstructed commit-by-commit; see `git log` for the full trail.
 
 _Dr. Mārcis Gasūns_
+
+## [0.0.0-test0]
+
+- Test entry written twice on purpose to prove the required check
+
+
+## [0.0.0-test1]
+
+- Test entry written twice on purpose to prove the required check
