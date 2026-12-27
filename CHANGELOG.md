@@ -20,8 +20,3 @@ _Dr. Mārcis Gasūns_
 ## [0.0.0-test0]
 
 - Test entry written twice on purpose to prove the required check
-
-
-## [0.0.0-test1]
-
-- Test entry written twice on purpose to prove the required check
